@@ -1,0 +1,10 @@
+/*
+*	 Author: bslthemes
+*	 Author URL: http://themeforest.net/user/bslthemes
+*/
+
+/*
+	Custom CSS
+*/
+/* DEI tab hidden */
+li[data-id="menu-item-916"],#card-dei{display:none!important}
